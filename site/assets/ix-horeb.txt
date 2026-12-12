@@ -1,0 +1,6 @@
+Horeb boot prototype
+
+A crop from the QEMU VGA console of new-human-shell/ix at
+4288d07edf5a1b837816974bc63d622301a0dca6, using the host Linux kernel.
+Captured with KERNEL_CMDLINE=console=tty0 VM_MEMORY=2G bash vm.sh mnt/horeb
+and QEMU's screendump command.
