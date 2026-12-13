@@ -68,6 +68,9 @@ figcaption { margin-top: .5rem; font-size: .89rem; }
 .launch-media { margin-top: auto; }
 .launch-media img { width: 100%; border: 1px solid #ad958375; border-radius: .2rem; }
 .launch-media figcaption { color: #e8cdbc; }
+.ix-summary p { max-width: 60ch; }
+.ix-summary pre { width: fit-content; max-width: 100%; margin: .4rem 0 1rem; padding: .75rem 1rem; background: #1c1720; border-radius: .2rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+.ix-summary .launch-media { max-width: 45rem; }
 .android-preview { display: flex; gap: clamp(1rem, 4vw, 2.5rem); align-items: center; margin-top: clamp(2rem, 5vw, 4rem); }
 .android-preview figure { width: clamp(5rem, 19vw, 10rem); flex: none; }
 .android-preview img { border-radius: .3rem; }
