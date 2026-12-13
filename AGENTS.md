@@ -5,3 +5,4 @@ Keep `site/assets/organization-mark.png` and the `site/mark.png` favicon identic
 `site/assets/organizations/new-human-shell.png` in the `thedynamiclinker.com`
 checkout. The approved mark is white `a|b` on black in Noto Sans Mono Regular.
 Lead into the existing YHWH and ix sections from that heading.
+Label each package in “Also in the shell” with its GitHub repository slug.
