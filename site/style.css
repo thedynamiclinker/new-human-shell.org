@@ -53,7 +53,16 @@ figcaption { margin-top: .5rem; font-size: .89rem; }
   .project-list article, .project-list a { grid-template-columns: minmax(0, 1fr); }
 }
 
-.launch-header { padding-block: clamp(2rem, 6vw, 4.5rem) clamp(1.2rem, 3vw, 2.1rem); }
+.launch-header {
+  display: flex;
+  align-items: center;
+  gap: clamp(.9rem, 2.5vw, 2rem);
+  padding-block: clamp(2rem, 6vw, 4.5rem) clamp(1.2rem, 3vw, 2.1rem);
+}
+.launch-header img { width: clamp(3.65rem, 7.5vw, 6rem); flex: none; border-radius: .35rem; }
+@media (max-width: 23rem) {
+  .launch-header h1 { font-size: clamp(2.75rem, 15vw, 3.4rem); }
+}
 .launch-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; padding: 1px; background: #432b32; margin-bottom: clamp(2.5rem, 6vw, 5rem); }
 .launch-project { padding: clamp(1.1rem, 3.2vw, 2.4rem); color: #fff4e7; display: flex; flex-direction: column; }
 .project-yhwh { background: #412c29; }
