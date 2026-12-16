@@ -58,7 +58,8 @@ figcaption { margin-top: .5rem; font-size: .89rem; }
 .project-yhwh { background: var(--root-surface); }
 .project-ix { background: var(--root-inset); }
 .launch-project h2 { font-size: clamp(4rem, 9vw, 7.25rem); }
-.launch-project h2 span { font-size: .4em; }
+.launch-project h2 small { font-size: .4em; }
+.ix-wordmark { position: relative; bottom: .12em; }
 .launch-project p { max-width: 40ch; margin-bottom: .85rem; }
 .launch-project .project-line { color: var(--root-accent); font: var(--root-heading-weight) clamp(1.45rem, 3.3vw, 2.6rem)/1.05 var(--root-heading); margin-bottom: 1.25rem; }
 .lineage { letter-spacing: .035em; }
