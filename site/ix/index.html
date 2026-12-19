@@ -26,12 +26,13 @@
     <div class="launch-project project-ix ix-summary">
       <p class="project-line">The second coming of Unix</p>
       <p class="lineage"><code>unix → nix → ix</code></p>
-      <p>ix is a small Linux system you can understand, change, and rebuild from inside. Start with a kernel, a static userspace, musl, and TinyCC.</p>
+      <p>ix is a small Linux system you can understand, change, and rebuild from inside. Start with <a href="https://github.com/new-human-shell/toybox">Toybox</a>, the Linux kernel, musl, and <a href="https://github.com/new-human-shell/tcc">TinyCC</a>.</p>
       <p>The length of the name picks how many ports to build from the top of <a href="https://github.com/new-human-shell/ix/blob/master/logos"><code>logos</code></a>. <code>tiny</code> takes four. Boot it in QEMU and run <code>/bin/bootstrap</code> to rebuild the userspace from its own sources.</p>
       <pre><code>git clone https://github.com/new-human-shell/ix.git
 cd ix
 make qemu-tiny</code></pre>
-      <p>Try <code>make network plan</code> to see what the next system adds.</p>
+      <p>Inside ix, run <code>bug</code> to see why the shell used to crash. Compare the addresses printed for <code>a</code> and <code>&amp;a</code> before and after the four-line fix in <code>/src/tcc.patch</code>.</p>
+      <p>Back on the host, try <code>make network plan</code> to see what the next system adds.</p>
       <div class="launch-actions">
         <a href="https://github.com/new-human-shell/ix">Read the source</a>
         <a href="../#zero-to-ix">The book, <code>zero-to-ix</code></a>
